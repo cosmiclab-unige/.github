@@ -12,7 +12,8 @@ We build artificial tactile sensing systems: flexible piezoelectric skins, the e
   <a href="#where-our-sensors-are-used"><b>Where our sensors are used</b></a> ·
   <a href="#datasets-and-papers"><b>Datasets and papers</b></a> ·
   <a href="#code"><b>Code</b></a> ·
-  <a href="#collaborations"><b>Collaborations</b></a>
+  <a href="#collaborations"><b>Collaborations</b></a> ·
+  <a href="https://github.com/cosmiclab-unige/cosmic-wiki/wiki"><b>Wiki</b></a>
 </p>
 
 ## Research
