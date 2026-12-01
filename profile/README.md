@@ -3,6 +3,11 @@
   <img src="img/banner-light.png" alt="COSMIC Lab, DITEN, University of Genoa: flexible, distributed tactile sensing for wearables, prosthetics and robotics" width="100%">
 </picture>
 
+<p align="center">
+  <a href="https://github.com/cosmiclab-unige/cosmic-wiki/wiki"><b>📖 COSMIC Lab Wiki</b></a><br>
+  <sub>How we fabricate piezoelectric skins, read them out with interface electronics, and process their signals. Our knowledge base for students and anyone curious.</sub>
+</p>
+
 **COSMIC Lab** (Connected Objects, Sensing Materials and Integrated Circuits) is a research group at DITEN, the Department of Electrical, Electronic, Telecommunication Engineering and Naval Architecture of the University of Genoa.
 
 We build artificial tactile sensing systems: flexible piezoelectric skins, the electronics that read them, and the algorithms that turn their signals into touch, for prosthetic hands, robots and wearables.
@@ -12,7 +17,8 @@ We build artificial tactile sensing systems: flexible piezoelectric skins, the e
   <a href="#where-our-sensors-are-used"><b>Where our sensors are used</b></a> ·
   <a href="#datasets-and-papers"><b>Datasets and papers</b></a> ·
   <a href="#code"><b>Code</b></a> ·
-  <a href="#collaborations"><b>Collaborations</b></a>
+  <a href="#collaborations"><b>Collaborations</b></a> ·
+  <a href="https://github.com/cosmiclab-unige/cosmic-wiki/wiki"><b>Wiki</b></a>
 </p>
 
 ## Research
